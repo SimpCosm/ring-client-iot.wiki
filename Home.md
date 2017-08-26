@@ -27,6 +27,7 @@ After implementing these basic goals, the client can also support create a new a
 ## Future of the project
 
  - generalize and stabilize command execution architecture
+ - extend more commands
  - support a client configuration file
 
 ## Thanks
