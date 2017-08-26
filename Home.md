@@ -10,6 +10,9 @@ I applied to GSoC because I loved the concept of the project that I would work o
 During the summer, I work for GNU [Ring](https://ring.cx/) project. 
 > Ring is a free and universal communication platform which preserves the users' privacy and freedoms.
 
+Ring is not just a communication tool for messaging and telephone, it is also a building block for IoT project. The developers can re-use the universal communications technology of Ring with its portable library on the IoT system.
+
+The Goal of my project is to create a client for iot devices. Using the iot-client, the Ring user can remote control Ring or an iot system using the chat(instant messaging).
 
 ## My Project
 
